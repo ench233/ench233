@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="44" viewBox="0 0 460 44" role="img" aria-label="Hi, I'm ench ~☆">
+  <defs>
+    <clipPath id="reveal">
+      <rect class="mask" x="88" y="0" width="286" height="44"/>
+    </clipPath>
+    <style>
+      .txt{font-family:"Cascadia Mono","JetBrains Mono","SF Mono",ui-monospace,Consolas,monospace;font-size:23px;font-weight:700;fill:#bbabff;letter-spacing:-.01em}
+      .sub{fill:#e6edf3}
+      .star{fill:#56ccf2}
+      .mask{animation:typeIn 2.2s steps(17,end) 1 both}
+      .cur{fill:#bbabff;animation:blink 1.05s step-end infinite}
+      @keyframes typeIn{from{width:0}to{width:286px}}
+      @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+      @media (prefers-reduced-motion:reduce){.mask{animation:none;width:286px}.cur{animation:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#reveal)">
+    <text x="230" y="30" text-anchor="middle" class="txt"><tspan class="sub">Hi, I'm </tspan>ench<tspan class="star"> ~☆</tspan></text>
+  </g>
+  <rect class="cur" x="345" y="10" width="2.5" height="23" rx="1"/>
+</svg>

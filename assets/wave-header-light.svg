@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="88" viewBox="0 0 896 88" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e6effc"/>
+      <stop offset="52%" stop-color="#cec6f2"/>
+      <stop offset="100%" stop-color="#7c6ad1"/>
+    </linearGradient>
+    <linearGradient id="wg2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#cec6f2" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#7c6ad1" stop-opacity="0.22"/>
+    </linearGradient>
+    <style>
+      .w1{animation:drift1 14s ease-in-out infinite alternate}
+      .w2{animation:drift2 19s ease-in-out infinite alternate}
+      @keyframes drift1{0%{transform:translateX(0)}100%{transform:translateX(-48px)}}
+      @keyframes drift2{0%{transform:translateX(-36px)}100%{transform:translateX(12px)}}
+      @media (prefers-reduced-motion:reduce){.w1,.w2{animation:none}}
+    </style>
+  </defs>
+  <g >
+    <path class="w2" d="M-60 0 H980 V44 C820 74 640 22 460 50 C280 78 120 26 -60 56 Z" fill="url(#wg2)"/>
+    <path class="w1" d="M-40 0 H980 V32 C810 68 650 10 470 42 C290 72 130 14 -40 46 Z" fill="url(#wg)" opacity="0.9"/>
+  </g>
+</svg>
