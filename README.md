@@ -10,14 +10,15 @@
 
 ```sh
 $ whoami
-ench (@ench233) · Beijing · Necron
+ench (@ench233) · Beijing · @Necron-Dev
 
 $ echo $STACK
-Kotlin · TypeScript · JavaScript
+Rust · Kotlin · Java · TypeScript · Dart · Python · C++
 ```
 
 <samp>
   <a href="https://enchnya.com">enchnya.com</a> .
+  <a href="https://github.com/Necron-Dev">@Necron-Dev</a> .
   <a href="https://github.com/ench233?tab=repositories">repos</a>
 </samp><br clear="right" />
 
